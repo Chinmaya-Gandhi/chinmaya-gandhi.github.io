@@ -3,7 +3,34 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chinmaya Gandhi — Senior Frontend Engineer & UI Architect</title>
+<title>Chinmaya Gandhi — UI/UX Architect</title>
+<meta name="description" content="UI/UX architect with 13+ years building enterprise web and mobile interfaces: design systems, live-data dashboards, India–Germany teams. Available now.">
+<link rel="canonical" href="https://chinmaya-gandhi.github.io/">
+<link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- Link previews: LinkedIn, WhatsApp, Slack, Teams, X -->
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Chinmaya Gandhi">
+<meta property="og:title" content="Chinmaya Gandhi — UI/UX Architect">
+<meta property="og:description" content="13+ years designing and building enterprise web and mobile interfaces: design systems, live-data dashboards, India–Germany teams. Available now · Open to Pune / Hybrid.">
+<meta property="og:url" content="https://chinmaya-gandhi.github.io/">
+<meta property="og:image" content="https://chinmaya-gandhi.github.io/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chinmaya Gandhi, UI/UX Architect. Available now, open to Pune or hybrid.">
+<meta property="og:locale" content="en_IN">
+<meta property="profile:first_name" content="Chinmaya">
+<meta property="profile:last_name" content="Gandhi">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chinmaya Gandhi — UI/UX Architect">
+<meta name="twitter:description" content="13+ years designing and building enterprise web and mobile interfaces: design systems, live-data dashboards, India–Germany teams. Available now · Open to Pune / Hybrid.">
+<meta name="twitter:image" content="https://chinmaya-gandhi.github.io/og-image.png">
+<meta name="twitter:image:alt" content="Chinmaya Gandhi, UI/UX Architect. Available now, open to Pune or hybrid.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Chinmaya Gandhi","jobTitle":"UI/UX Architect","url":"https://chinmaya-gandhi.github.io/","image":"https://chinmaya-gandhi.github.io/og-image.png","sameAs":["https://www.linkedin.com/in/chinmayagandhi/"],"address":{"@type":"PostalAddress","addressLocality":"Mumbai","addressCountry":"IN"},"knowsLanguage":["en","hi","mr","gu","de"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -250,6 +277,23 @@ section{
 }
 .pill:hover{background:var(--a1);color:#fff;border-color:var(--a1);}
 .pill svg{width:14px;height:14px;flex-shrink:0;}
+.pill-cv{color:var(--a1);border-color:color-mix(in srgb,var(--a1) 45%,transparent);font-weight:600;}
+.status-chip{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:7px 16px;margin-bottom:14px;
+  border-radius:50px;font-size:13.5px;font-weight:600;
+  color:color-mix(in srgb,var(--a3) 75%,var(--text));
+  background:color-mix(in srgb,var(--a3) 10%,transparent);
+  border:1px solid color-mix(in srgb,var(--a3) 35%,transparent);
+}
+.status-dot{
+  width:8px;height:8px;border-radius:50%;flex-shrink:0;
+  background:var(--a3);animation:spulse 2s ease-out infinite;
+}
+@keyframes spulse{
+  0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--a3) 55%,transparent);}
+  100%{box-shadow:0 0 0 8px transparent;}
+}
 
 .exp-badge{
   display:inline-flex;align-items:center;gap:8px;
@@ -364,6 +408,7 @@ section{
   font-family:var(--f-display);font-size:1.15rem;
   font-weight:700;margin-bottom:2px;
 }
+.exp-role-note{font-weight:400;color:var(--muted);}
 .exp-co{font-size:.9rem;color:var(--a1);font-weight:600;margin-bottom:7px;}
 .exp-meta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:14px;}
 .exp-meta span{
@@ -516,7 +561,7 @@ section{
 @media(prefers-reduced-motion:reduce){
   .reveal{opacity:1;transform:none;}
   .photo-ring{animation:none;}
-  .scroll-hint,.exp-badge{animation:none;}
+  .scroll-hint,.exp-badge,.status-dot{animation:none;}
 }
 .cert-block{
   margin-top:16px;
@@ -532,7 +577,7 @@ section{
   gap:10px;
 }
 @media(min-width:640px){
-  .cert-rows{ grid-template-columns:repeat(3,1fr); }
+  .cert-rows{ grid-template-columns:repeat(2,1fr); }
 }
 .cert-row{
   padding:12px 16px;
@@ -629,8 +674,9 @@ section{
         <div class="photo-ring"></div>
       </div>
     </div>
+    <div class="reveal d1"><span class="status-chip"><span class="status-dot" aria-hidden="true"></span>Available now · Open to Pune / Hybrid</span></div>
     <h1 class="hero-name reveal d1" data-i18n="hero_name">Chinmaya <span class="ac">Gandhi</span></h1>
-    <div class="hero-role reveal d2" data-i18n="hero_role">Senior Frontend Engineer &amp; UI Architect</div>
+    <div class="hero-role reveal d2" data-i18n="hero_role">UI/UX Architect · Design Systems · Enterprise Web &amp; Mobile</div>
     <p class="hero-tag reveal d3" data-i18n="hero_tag">
       13+ years of technical ownership across enterprise UI architecture and hands-on team leadership — setting standards, shipping at scale, and bridging engineering with people.
     </p>
@@ -646,6 +692,10 @@ section{
       <a href="https://www.linkedin.com/in/chinmayagandhi/" target="_blank" class="pill">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
         LinkedIn
+      </a>
+      <a href="Chinmaya_Gandhi_CV.pdf" download="Chinmaya_Gandhi_UI_UX_Architect_CV.pdf" class="pill pill-cv">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Download CV
       </a>
       <span class="pill">📍 Mumbai, India</span>
     </div>
@@ -681,12 +731,19 @@ section{
           <div class="story-card-body">From writing JSP presentation layers in Pune to architecting a global design system at thyssenkrupp — the story is about consistent end-to-end ownership.</div>
         </div>
 
+        <div class="story-card" style="--card-accent:linear-gradient(90deg,#00dfc0,#ffb347)">
+          <span class="story-card-icon">🏭</span>
+          <div class="story-card-label">The Latest</div>
+          <div class="story-card-num">Uhde.io</div>
+          <div class="story-card-title">A plant-monitoring app, redesigned around live data</div>
+          <div class="story-card-body">Researched, mocked up and rebuilt tk Uhde's React Native app — a new visual design, live charts and filters, role-based access and tablet layouts. Now on Google Play for internal users.</div>
+        </div>
         <div class="story-card" style="--card-accent:linear-gradient(90deg,#00dfc0,#7c6aff)">
           <span class="story-card-icon">🏗️</span>
           <div class="story-card-label">The Scale</div>
-          <div class="story-card-num">Org-wide</div>
-          <div class="story-card-title">Enterprise UI that serves thousands</div>
-          <div class="story-card-body">Architected the Universal Content Platform — an Angular component library adopted across multiple teams in India and Germany, establishing UI standards org-wide.</div>
+          <div class="story-card-num">250+</div>
+          <div class="story-card-title">Production projects on one component library</div>
+          <div class="story-card-body">Architected the Universal Content Platform — an org-wide Angular CMS and component library with 380+ components, used by teams in India and Germany. Personally designed and built about 85–90 of them.</div>
         </div>
 
         <div class="story-card" style="--card-accent:linear-gradient(90deg,#ff6a9b,#ffb347)">
@@ -713,6 +770,13 @@ section{
           <div class="story-card-body">CarValoo — sole frontend engineer from design through shipped product. Stack chosen independently when the standard tooling didn't fit the problem.</div>
         </div>
 
+        <div class="story-card" style="--card-accent:linear-gradient(90deg,#ffb347,#ff6a9b)">
+          <span class="story-card-icon">🏅</span>
+          <div class="story-card-label">The Recognition</div>
+          <div class="story-card-num">SPOT Award</div>
+          <div class="story-card-title">An AI idea that made the web more accessible</div>
+          <div class="story-card-body">Initiated and built an AI solution that generates alt-text options for website images — cutting tedious manual work and improving accessibility. Recognised with a SPOT Award at thyssenkrupp.</div>
+        </div>
         <div class="story-card" style="--card-accent:linear-gradient(90deg,#ff6a9b,#7c6aff)">
           <span class="story-card-icon">🌍</span>
           <div class="story-card-label">The Communicator</div>
@@ -738,25 +802,27 @@ section{
       <div class="exp-item reveal d1">
         <div class="exp-dot">🏗️</div>
         <div class="exp-card">
-          <div class="exp-role">Sr. Consultant — Frontend Architect &amp; Lead</div>
+          <div class="exp-role">UI Architect &amp; Frontend Lead <span class="exp-role-note">(Sr. Consultant)</span></div>
           <div class="exp-co">thyssenkrupp India Pvt. Ltd.</div>
           <div class="exp-meta">
             <span>📅 Dec 2018 – Oct 2026</span>
             <span>📍 Mumbai, India</span>
           </div>
-          <div class="exp-sub">Architecture &amp; Technical Governance</div>
+          <div class="exp-sub">Product &amp; Platform Work</div>
           <ul class="bullets">
-            <li>Architected and maintained <strong>Universal Content Platform (UCP)</strong> — an internal Angular component library adopted org-wide, acting as the de facto technical-standards owner across multiple teams.</li>
-            <li>Independently evaluated a Streamlit limitation and selected <strong>React</strong> (over the team's standard Angular stack) to build an <strong>eBOM visualisation PoC</strong> — designing navigation for multi-level nested hierarchies with AI-assisted auto-detection of component relationships from uploaded engineering drawings.</li>
-            <li>Owned the complete front-end UI/UX of <strong>CarValoo</strong>, a React Native fleet-health monitoring app, end-to-end as sole frontend engineer — from design through shipped product.</li>
-            <li>Established the <strong>i18n architecture</strong> for multi-language support across all org projects, coordinating rollout across project teams for consistent global-market readiness.</li>
+            <li>Redesigned and rebuilt <strong>Uhde.io</strong>, tk Uhde's React Native plant-monitoring app — researched modern mobile UX, created mock-ups for a new visual design, then rebuilt it end to end with live-data dashboards, new charts and filters, skeleton loaders, <strong>role-based access</strong> (Keycloak) and tablet-ready layouts. Reviewed weekly with the German owners; now on <strong>Google Play</strong> for internal users.</li>
+            <li>Architected and maintained the <strong>Universal Content Platform (UCP)</strong> — an org-wide Angular CMS and component library live across <strong>250+ production projects</strong>. Personally designed and built about 85–90 of its <strong>380+ components</strong>, documented in Storybook as the single source of truth for designers and engineers.</li>
+            <li>Chose <strong>React</strong> over the team's standard Angular stack when Streamlit hit its limits, then designed the <strong>eBOM proof of concept</strong> — information architecture for multi-level assembly hierarchies, a drag-and-drop BOM tree, and a human-in-the-loop step where engineers approve the component relationships AI detects in engineering drawings.</li>
+            <li>Owned the complete UI/UX of <strong>CarValoo</strong>, a React Native fleet-health app, as sole frontend engineer — shipped to production with 25+ users and a 150+ vehicle fleet, and later spun off as an independent company.</li>
           </ul>
-          <div class="exp-sub">People Leadership &amp; Knowledge Sharing</div>
+          <div class="exp-sub">Standards &amp; People Leadership</div>
           <ul class="bullets">
-            <li>Informally led a <strong>4-person development and testing team</strong> — selecting tasks from the backlog, owning technical direction, and ensuring delivery against committed timelines.</li>
-            <li><strong>Sole point of contact</strong> between Team-India and Team-Germany for sprint/backlog refinement and cross-team issue resolution.</li>
-            <li>Founded and led an internal <strong>Lunch-&-Learn programme</strong> — sessions on modern CSS/HTML semantic markup and a Tailwind adoption PoC — raising frontend standards across teams.</li>
-            <li>Onboarded new hires and trainees; participated in <strong>technical interview panels</strong> (junior and peer-level), evaluating frontend skills as part of the hiring process.</li>
+            <li>Established the <strong>i18n architecture</strong> for organisation projects, with per-component label configuration in every supported language.</li>
+            <li>Drove <strong>WCAG / ARIA</strong> accessibility and semantic-markup standards into the component library; initiated and built an AI solution that generates alt-text for website images, earning a <strong>SPOT Award</strong>.</li>
+            <li>Informally led a <strong>4-person development and testing team</strong> — choosing backlog work, owning technical and design decisions, and delivering against committed timelines.</li>
+            <li>Served as the <strong>sole point of contact</strong> between Team India and Team Germany for sprint/backlog refinement and cross-team issue resolution.</li>
+            <li>Founded and led an internal <strong>Lunch-&amp;-Learn programme</strong> on modern CSS, semantic HTML and a Tailwind adoption PoC; onboarded new hires and sat on <strong>technical interview panels</strong>.</li>
+            <li>Brought <strong>AI coding assistants and LLM tooling</strong> into the team's prototyping and code-review workflow.</li>
           </ul>
         </div>
       </div>
@@ -831,6 +897,16 @@ section{
       <div class="skills-strip">
 
         <div class="skill-card">
+          <div class="skill-card-title">🎯 UX &amp; Interaction Design</div>
+          <span class="tag e">Information Architecture</span>
+          <span class="tag e">Interaction Design</span>
+          <span class="tag e">Role-based UX</span>
+          <span class="tag p">Visual Design</span>
+          <span class="tag p">Figma (Mock-ups &amp; Handoff)</span>
+          <span class="tag p">Mobile UX (iOS / Android)</span>
+          <span class="tag p">Code PoCs</span>
+        </div>
+        <div class="skill-card">
           <div class="skill-card-title">⚡ Frameworks</div>
           <span class="tag e">Angular (v18+)</span>
           <span class="tag e">TypeScript</span>
@@ -856,15 +932,18 @@ section{
           <span class="tag p">jQuery</span>
           <span class="tag p">AJAX</span>
           <span class="tag f">Core Java</span>
+          <span class="tag f">Python / FastAPI</span>
         </div>
 
         <div class="skill-card">
-          <div class="skill-card-title">🏗️ Architecture</div>
-          <span class="tag e">Nx Monorepo</span>
+          <div class="skill-card-title">🏗️ Design Systems &amp; Architecture</div>
+          <span class="tag e">Design Systems</span>
           <span class="tag e">Component Libraries</span>
+          <span class="tag e">Storybook</span>
+          <span class="tag e">Nx Monorepo</span>
           <span class="tag e">i18n Architecture</span>
+          <span class="tag p">Design Tokens</span>
           <span class="tag p">CMS Integration</span>
-          <span class="tag p">Design Systems</span>
           <span class="tag p">Performance Optimisation</span>
         </div>
 
@@ -884,9 +963,16 @@ section{
           <div class="skill-card-title">🌍 Platform &amp; Standards</div>
           <span class="tag e">W3C Standards</span>
           <span class="tag e">Cross-browser Compat.</span>
-          <span class="tag p">Data Visualisation</span>
-          <span class="tag p">Accessibility (a11y)</span>
+          <span class="tag e">Accessibility (WCAG / ARIA)</span>
           <span class="tag p">AI-assisted Development</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-card-title">📊 Data Visualisation</div>
+          <span class="tag p">Live-data Dashboards</span>
+          <span class="tag p">Charts &amp; Filters</span>
+          <span class="tag p">Nested Data Hierarchies</span>
+          <span class="tag p">Highcharts</span>
+          <span class="tag p">Chart.js</span>
         </div>
 
       </div>
@@ -925,6 +1011,22 @@ section{
       </div>
 
       <div class="merit-card reveal d1">
+        <div class="merit-icon">🏅</div>
+        <div>
+          <div class="merit-title">SPOT Award</div>
+          <div class="merit-sub">thyssenkrupp</div>
+          <div class="merit-desc">For initiating and building an AI solution that generates alt-text options for website images — improving accessibility and cutting tedious manual work.</div>
+        </div>
+      </div>
+      <div class="merit-card reveal d2">
+        <div class="merit-icon">🦸</div>
+        <div>
+          <div class="merit-title">Agile Avengers</div>
+          <div class="merit-sub">thyssenkrupp</div>
+          <div class="merit-desc">Recognised for living agile values and principles in everyday work.</div>
+        </div>
+      </div>
+      <div class="merit-card reveal d3">
         <div class="merit-icon">🏆</div>
         <div>
           <div class="merit-title">Hack4TK Hackathon</div>
@@ -932,8 +1034,7 @@ section{
           <div class="merit-desc">Built a working logistics/GPS analytics solution processing barge movements between ports during a 24-hour non-stop internal hackathon — rapid prototyping under pressure.</div>
         </div>
       </div>
-
-      <div class="merit-card reveal d2">
+      <div class="merit-card reveal d1">
         <div class="merit-icon">🌐</div>
         <div>
           <div class="merit-title">all4e.com — Event Management Site</div>
@@ -941,17 +1042,7 @@ section{
           <div class="merit-desc">Designed, developed and wrote content for a complete WordPress event management website spanning digital and offline modules.</div>
         </div>
       </div>
-
-      <div class="merit-card reveal d3">
-        <div class="merit-icon">❤️</div>
-        <div>
-          <div class="merit-title">CSR Volunteer Lead</div>
-          <div class="merit-sub">WittyBee Technologies</div>
-          <div class="merit-desc">Led a volunteer team in CSR initiatives focused on educating underprivileged children from nearby communities — an early expression of people-first leadership.</div>
-        </div>
-      </div>
-
-      <div class="merit-card reveal d1">
+      <div class="merit-card reveal d2">
         <div class="merit-icon">📰</div>
         <div>
           <div class="merit-title">PRO &amp; Magazine Founder</div>
@@ -959,22 +1050,12 @@ section{
           <div class="merit-desc">Founded and managed a monthly departmental magazine, coordinating the student council and providing creative and technical direction to the I-Tech committee.</div>
         </div>
       </div>
-
-      <div class="merit-card reveal d2">
+      <div class="merit-card reveal d3">
         <div class="merit-icon">🥈</div>
         <div>
           <div class="merit-title">National Cyber Olympiad — 2nd Rank</div>
           <div class="merit-sub">National Science Foundation</div>
           <div class="merit-desc">Secured 2nd rank nationally in the Cyber Olympiad. Also cleared the 4th and 5th National Science Olympiads.</div>
-        </div>
-      </div>
-
-      <div class="merit-card reveal d3">
-        <div class="merit-icon">🎤</div>
-        <div>
-          <div class="merit-title">Debates, Quizzes &amp; TechFests</div>
-          <div class="merit-sub">Rotaract · Quest Club · ORION TechFest</div>
-          <div class="merit-desc">Active participant in interschool debates, quizzes, and intercollegiate tech fests including events by Rotaract Club, Ramkrishna Math, and ORION TechFest.</div>
         </div>
       </div>
 
@@ -996,6 +1077,10 @@ section{
           <a href="https://www.futurelearn.com/certificates/upzexox" target="_blank" class="cert-row-link">View ↗</a>
         </div>
         <div class="cert-row">
+          <div class="cert-row-name">ITIL 4 Foundation — IT Service Management</div>
+          <div class="cert-row-issuer">Certified 2021</div>
+        </div>
+        <div class="cert-row">
           <div class="cert-row-name">Certified AngularJS Developer</div>
           <div class="cert-row-issuer">Vskills — India's Largest Certification Body</div>
           <a href="https://www.vskills.in/certification/38265-certified-angular-js-developer-chinmaya-gandhi" target="_blank" class="cert-row-link">View ↗</a>
@@ -1015,7 +1100,7 @@ section{
 <section id="cta">
   <div class="container">
     <div class="reveal">
-      <div class="cta-badge">🚀 Open to Lead, Architect &amp; Engineering Leadership Roles</div>
+      <div class="cta-badge"><span class="status-dot" aria-hidden="true"></span>Available now · Open to Lead, Architect &amp; Engineering Leadership Roles</div>
     </div>
     <h2 class="cta-title reveal d1">
       You don't just need someone<br>who can <span style="color:var(--a1)">build</span> — you need someone<br>who can <span style="color:var(--a2)">lead</span>.
@@ -1024,11 +1109,12 @@ section{
       In 13+ years, I've shipped enterprise platforms, made high-stakes technical calls solo, led teams across two continents, and built engineering culture from the ground up — not because I was asked to, but because I saw what was needed.
     </p>
     <p class="cta-sub2 reveal d2">
-      If you're looking for a Senior Frontend Engineer, Lead UI Architect, or someone to grow into an Engineering Manager — someone who owns outcomes, not just tickets — let's talk.
+      If you're looking for a UI/UX Architect, a Frontend Lead, or someone to grow into an Engineering Manager — someone who owns outcomes, not just tickets — let's talk.
     </p>
     <div class="cta-btns reveal d3">
       <a href="mailto:chinmaya90@gmail.com" class="cta-btn primary">✉️ Start the Conversation</a>
       <a href="https://www.linkedin.com/in/chinmayagandhi/" target="_blank" class="cta-btn secondary">🔗 LinkedIn Profile</a>
+      <a href="Chinmaya_Gandhi_CV.pdf" download="Chinmaya_Gandhi_UI_UX_Architect_CV.pdf" class="cta-btn secondary">📄 Download CV</a>
     </div>
   </div>
 </section>
@@ -1038,8 +1124,8 @@ section{
 const I18N = {
   en:{
     hero_name:'Chinmaya <span class="ac">Gandhi</span>',
-    hero_role:'Senior Frontend Engineer &amp; UI Architect',
-    hero_tag:'13+ years of enterprise frontend architecture, team leadership, and cross-border delivery — now seeking deeper architectural ownership and formal people-leadership responsibility.',
+    hero_role:'UI/UX Architect · Design Systems · Enterprise Web &amp; Mobile',
+    hero_tag:'13+ years of technical ownership across enterprise UI architecture and hands-on team leadership — setting standards, shipping at scale, and bridging engineering with people.',
     about_eye:'01 — The Person Behind the Code',
     about_title:'The story so <span class="hl">far</span>',
     about_body:'I started writing code in 2013 and never stopped — but somewhere along the way, I realised that <strong>the best frontend engineers don\'t just write great code, they raise the bar for everyone around them.</strong> Over 13+ years, I\'ve architected enterprise UI platforms, made high-stakes stack decisions independently, shipped a React Native app solo, and built a knowledge-sharing culture where there wasn\'t one. I\'m not looking for a job title — I\'m looking for the right room to do my best work, and to help others do theirs.',
@@ -1047,7 +1133,7 @@ const I18N = {
   },
   hi:{
     hero_name:'चिन्मय <span class="ac">गांधी</span>',
-    hero_role:'वरिष्ठ फ्रंटएंड इंजीनियर एवं UI आर्किटेक्ट',
+    hero_role:'UI/UX आर्किटेक्ट · डिज़ाइन सिस्टम · एंटरप्राइज़ वेब और मोबाइल',
     hero_tag:'13+ वर्षों का एंटरप्राइज़ फ्रंटएंड आर्किटेक्चर और टीम नेतृत्व का अनुभव — अब आर्किटेक्चरल स्वामित्व और औपचारिक लोक-नेतृत्व की भूमिका की तलाश में।',
     about_eye:'01 — कोड के पीछे का इंसान',
     about_title:'अब तक की <span class="hl">कहानी</span>',
@@ -1056,7 +1142,7 @@ const I18N = {
   },
   mr:{
     hero_name:'चिन्मय <span class="ac">गांधी</span>',
-    hero_role:'वरिष्ठ फ्रंटएंड अभियंता आणि UI वास्तुविशारद',
+    hero_role:'UI/UX आर्किटेक्ट · डिझाइन सिस्टम · एंटरप्राइझ वेब आणि मोबाइल',
     hero_tag:'13+ वर्षांचा एंटरप्राइझ फ्रंटएंड आर्किटेक्चर आणि टीम नेतृत्वाचा अनुभव — आता खोल आर्किटेक्चरल मालकी आणि औपचारिक लोक-नेतृत्व भूमिकेच्या शोधात.',
     about_eye:'01 — कोडमागचा माणूस',
     about_title:'आतापर्यंतची <span class="hl">कहाणी</span>',
@@ -1065,7 +1151,7 @@ const I18N = {
   },
   de:{
     hero_name:'Chinmaya <span class="ac">Gandhi</span>',
-    hero_role:'Senior Frontend Engineer &amp; UI-Architekt',
+    hero_role:'UI/UX-Architekt · Designsysteme · Enterprise Web &amp; Mobile',
     hero_tag:'13+ Jahre Enterprise-Frontend-Architektur, Teamführung und grenzüberschreitende Lieferung — jetzt auf der Suche nach tieferer architektonischer Verantwortung und formeller Führungsrolle.',
     about_eye:'01 — Der Mensch hinter dem Code',
     about_title:'Die bisherige <span class="hl">Geschichte</span>',
